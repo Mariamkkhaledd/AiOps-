@@ -1,0 +1,6 @@
+{
+  "anomaly_start_iso": "2026-03-11T20:30:00",
+  "anomaly_end_iso": "2026-03-11T20:31:00",
+  "anomaly_type": "Error Spike",
+  "expected_behavior": "Grafana should show an error spike during this time"
+}
